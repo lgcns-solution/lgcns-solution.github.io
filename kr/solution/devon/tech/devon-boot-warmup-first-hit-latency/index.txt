@@ -1,0 +1,242 @@
+1:"$Sreact.fragment"
+2:I[5545,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-81016be690326a75.js"],"default"]
+3:I[9766,[],""]
+4:I[8924,[],""]
+5:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","479","static/chunks/app/%5Blocale%5D/solution/%5Bsolution%5D/%5BcontentType%5D/%5Bslug%5D/page-7e9b21690c9de33d.js"],""]
+6:I[7923,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-81016be690326a75.js"],"default"]
+9:I[4431,[],"OutletBoundary"]
+b:I[5278,[],"AsyncMetadataOutlet"]
+d:I[4431,[],"ViewportBoundary"]
+f:I[4431,[],"MetadataBoundary"]
+10:"$Sreact.suspense"
+12:I[7150,[],""]
+:HL["/_next/static/css/e1ac71e2939906af.css","style"]
+:HL["/_next/static/css/f197711123a0aa0f.css","style"]
+:HL["/_next/static/css/2211c6adfda74c5f.css","style"]
+0:{"P":null,"b":"1Fos0FH0olz6UVPWa4Q7B","p":"","c":["","kr","solution","devon","tech","devon-boot-warmup-first-hit-latency",""],"i":false,"f":[[["",{"children":[["locale","kr","d"],{"children":["solution",{"children":[["solution","devon","d"],{"children":[["contentType","tech","d"],{"children":[["slug","devon-boot-warmup-first-hit-latency","d"],{"children":["__PAGE__",{}]}]}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e1ac71e2939906af.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/f197711123a0aa0f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"}]}],["$","body",null,{"className":"antialiased","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"[{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"LG CNS\",\"url\":\"https://www.lgcns.com\",\"sameAs\":[\"https://github.com/lgcns-solution\"]},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"LG CNS Solutions\",\"url\":\"https://lgcns-solution.github.io\",\"inLanguage\":\"ko-KR\"}]"}}],["$","$L2",null,{}],["$","main",null,{"className":"min-h-screen","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"flex min-h-[60vh] flex-col items-center justify-center text-center px-4","children":[["$","h1",null,{"className":"text-6xl font-bold text-foreground","children":"404"}],["$","p",null,{"className":"mt-4 text-lg text-muted","children":"요청하신 페이지를 찾을 수 없습니다."}],["$","$L5",null,{"href":"/","className":"mt-8 rounded-lg bg-foreground px-6 py-3 text-sm font-medium text-white transition-opacity hover:opacity-80","children":"홈으로 돌아가기"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L6",null,{}]]}]]}]]}],{"children":[["locale","kr","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["solution",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["solution","devon","d"],["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2211c6adfda74c5f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],{"children":[["contentType","tech","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","devon-boot-warmup-first-hit-latency","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",null,["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false]},null,false]},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Ld",null,{"children":"$Le"}],null],["$","$Lf",null,{"children":["$","div",null,{"hidden":true,"children":["$","$10",null,{"fallback":null,"children":"$L11"}]}]}]]}],false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+13:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","792","static/chunks/app/%5Blocale%5D/solution/%5Bsolution%5D/layout-dc1bbe1e82b8bc19.js"],"Image"]
+14:I[9996,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-1cbf59d25a49fb83.js","792","static/chunks/app/%5Blocale%5D/solution/%5Bsolution%5D/layout-dc1bbe1e82b8bc19.js"],"default"]
+7:["$","div",null,{"children":[["$","div",null,{"className":"solution-header-bg header-devon border-b","style":{"borderColor":"#8C43A830"},"children":["$","div",null,{"className":"mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8","children":["$","div",null,{"className":"flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-8","children":[["$","div",null,{"className":"min-w-0 flex-1","children":[["$","$L5",null,{"href":"/kr/solution/devon/","className":"text-2xl font-bold","style":{"color":"#8C43A8"},"children":"DevOn"}],["$","p",null,{"className":"mt-1 text-sm text-muted","children":"Java/Spring 기반 통합 개발 프레임워크"}]]}],["$","div",null,{"className":"flex shrink-0 items-start sm:justify-end","children":["$","div",null,{"className":"flex h-14 w-full max-w-[10rem] items-center justify-start sm:h-16 sm:max-w-[12rem] sm:justify-end","children":["$","$L13",null,{"src":"/logos/devon.svg","alt":"DevOn logo","width":158,"height":40,"className":"h-8 w-auto max-w-full origin-left object-contain object-left sm:h-9 sm:origin-right sm:object-right","style":{"transform":"scale(0.7)"},"sizes":"(min-width: 640px) 12rem, 10rem","priority":true}]}]}]]}]}]}],["$","$L14",null,{"solution":"devon","solutionColor":"#8C43A8","locale":"kr"}],["$","div",null,{"className":"page-content mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]
+15:T5b7,[{"@context":"https://schema.org","@type":"TechArticle","headline":"배포 직후 첫 거래 지연을 줄이는 DevOn Boot 워밍업","description":"배포 직후 첫 거래만 느려지는 원인을 프레임워크의 지연 초기화와 JVM 런타임 특성으로 짚고, DevOn Boot Warmup의 두 계층 구조와 Readiness Probe 연동, 3중 타임아웃, 적용 시 유의사항을 정리합니다.","datePublished":"2026-12-02","dateModified":"2026-12-02","inLanguage":"ko-KR","image":["https://lgcns-solution.github.io/og-default.png"],"mainEntityOfPage":{"@type":"WebPage","@id":"https://lgcns-solution.github.io/kr/solution/devon/tech/devon-boot-warmup-first-hit-latency/"},"url":"https://lgcns-solution.github.io/kr/solution/devon/tech/devon-boot-warmup-first-hit-latency/","publisher":{"@type":"Organization","name":"LG CNS Solutions","url":"https://lgcns-solution.github.io"},"author":{"@type":"Person","name":"DevOn솔루션팀"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DevOn","item":"https://lgcns-solution.github.io/kr/solution/devon/"},{"@type":"ListItem","position":2,"name":"Tech Blog","item":"https://lgcns-solution.github.io/kr/solution/devon/tech/"},{"@type":"ListItem","position":3,"name":"배포 직후 첫 거래 지연을 줄이는 DevOn Boot 워밍업","item":"https://lgcns-solution.github.io/kr/solution/devon/tech/devon-boot-warmup-first-hit-latency/"}]}]8:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$15"}}],["$","article",null,{"className":"mx-auto max-w-3xl","children":[["$","$L5",null,{"href":"/kr/solution/devon/tech/","className":"mb-6 inline-flex items-center gap-1 text-sm text-muted hover:text-foreground transition-colors","children":[["$","svg",null,{"className":"h-4 w-4","fill":"none","stroke":"currentColor","viewBox":"0 0 24 24","children":["$","path",null,{"strokeLinecap":"round","strokeLinejoin":"round","strokeWidth":2,"d":"M15 19l-7-7 7-7"}]}],"Tech Blog"," 목록으로"]}],["$","header",null,{"className":"mb-8","children":[["$","span",null,{"className":"mb-3 inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold text-white","style":{"backgroundColor":"#8C43A8"},"children":"Featured"}],["$","h1",null,{"className":"text-3xl font-bold tracking-tight text-foreground sm:text-4xl","children":"배포 직후 첫 거래 지연을 줄이는 DevOn Boot 워밍업"}],["$","p",null,{"className":"mt-3 text-lg text-muted","children":"배포 직후 첫 거래만 느려지는 원인을 프레임워크의 지연 초기화와 JVM 런타임 특성으로 짚고, DevOn Boot Warmup의 두 계층 구조와 Readiness Probe 연동, 3중 타임아웃, 적용 시 유의사항을 정리합니다."}],["$","div",null,{"className":"mt-6 flex flex-wrap items-center gap-4 border-y border-border py-4 text-sm text-muted","children":[["$","time",null,{"dateTime":"2026-12-02","children":"2026년 12월 2일"}],[["$","span",null,{"className":"text-border","children":"|"}],["$","span",null,{"children":"DevOn솔루션팀"}]],"$undefined","$undefined"]}],["$","div",null,{"className":"mt-4 flex flex-wrap gap-2","children":[["$","span","tech",{"className":"inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium","style":{"backgroundColor":"#8C43A815","color":"#8C43A8"},"children":"tech"}],["$","span","devon-boot",{"className":"inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium","style":{"backgroundColor":"#8C43A815","color":"#8C43A8"},"children":"devon-boot"}],["$","span","warmup",{"className":"inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium","style":{"backgroundColor":"#8C43A815","color":"#8C43A8"},"children":"warmup"}],["$","span","first-hit-latency",{"className":"inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium","style":{"backgroundColor":"#8C43A815","color":"#8C43A8"},"children":"first-hit-latency"}],["$","span","readiness-probe",{"className":"inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium","style":{"backgroundColor":"#8C43A815","color":"#8C43A8"},"children":"readiness-probe"}],"$L16"]}]]}],"$L17"]}]]
+16:["$","span","startup-performance",{"className":"inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium","style":{"backgroundColor":"#8C43A815","color":"#8C43A8"},"children":"startup-performance"}]
+18:T4d00,<h2>들어가며</h2>
+<p>배포를 한 뒤 서버를 올렸고, 헬스체크는 정상. 로그에도 에러가 없습니다. 그런데 배포 직후 들어온 조회 거래 몇 건이 평소 수십 밀리초 수준에서 수 초로 튀고, 채널 게이트웨이 타임아웃에 걸려 고객 화면에 오류가 표시됩니다. 잠시 뒤 같은 거래를 다시 호출하면 아무 문제 없이 호출됩니다.</p>
+<p>재현이 어렵고 로그에도 흔적이 남지 않는 이 현상을 <strong>첫 거래 지연(first-hit latency)</strong> 이라고 부릅니다. 이 현상의 경우 부하 테스트 도구는 대개 램프업 구간을 두고 그 구간에서 이미 워밍업이 끝나버려 테스트에서는 드러나지 않고, 운영 시에만 재현되어 문제가 됩니다.</p>
+<p>금융 채널에서는 이 문제가 단순한 성능 이슈로 끝나지 않습니다. 롤링 업데이트로 파드가 순차 교체되거나 오토스케일링으로 증설될 때마다 같은 일이 반복되므로, 배포 빈도가 높아질수록 첫 거래 지연 노출 횟수도 늘어납니다.</p>
+<h2>왜 첫 거래만 느린가</h2>
+<p><img src="/content-assets/devon/tech/assets/devon-boot-warmup-first-hit-latency/startup-gap.png" alt="기동 완료와 거래 준비 완료 사이의 시점 차이"></p>
+<p>Spring Boot가 남기는 'Started Application in xx seconds' 로그는 <strong>클래스패스 스캔과 Bean 생성, 자동 구성, 웹서버 포트 오픈이 끝났다는 뜻</strong>이며, 요청을 처리하는 경로까지 준비됐다는 뜻은 아닙니다. Spring Boot는 빠른 기동을 위해 많은 작업들을 첫 요청 시점으로 미룹니다. 그래서 첫 거래가 지연되는 이유를 크게 두 가지 측면에서 해석할 수 있습니다.</p>
+<p><strong>첫째는 프레임워크가 미뤄 둔 초기화입니다.</strong> 대표적으로 <code>spring.mvc.servlet.load-on-startup</code>의 기본값이 -1인데, 이로 인해 DispatcherServlet이 기동 시점이 아닌 첫 요청이 들어올 때 초기화됩니다. 핸들러 매핑·필터 체인·메시지 컨버터 해석과 Jackson 직렬화 컴포넌트도 이때 생성됩니다. 커넥션풀은 기동 시 객체만 만들어 두고, 최소 유휴 커넥션을 채우기 전에 거래가 들어오면 그 자리에서 커넥션을 만들어 DB 인증과 TCP 핸드셰이크 시간을 응답시간에 더합니다. Redis 커넥션 생성이나 Kafka 브로커 연결·메타데이터 조회도 최초 사용 시점이며, 네트워크가 끼는 만큼 편차가 큽니다. 기동 시간을 줄이기 위해 <code>spring.main.lazy-initialization</code>(기본값 false)을 설정한 프로젝트라면 Bean 생성까지 첫 거래로 밀립니다.</p>
+<p><strong>둘째는 JVM 런타임 특성입니다.</strong> 첫 요청은 그 코드 경로를 처음 지나가는 요청이기도 합니다. 처리에 필요한 클래스가 그 순간 로딩·검증되고, 바이트코드는 아직 기계어로 컴파일되지 않아 인터프리터로 실행됩니다. JIT 컴파일러는 같은 코드가 여러 번 호출된 뒤에야 개입하는데, HotSpot의 기본 임계값은 1차 컴파일(C1) 200회, 최적화 컴파일(C2) 5,000회(<code>java -XX:+PrintFlagsFinal -version</code>의 <code>Tier3InvocationThreshold</code>·<code>Tier4InvocationThreshold</code>)이며, 초반 몇 건은 이 문턱에 한참 못 미칩니다.</p>
+<p>결국 첫 요청 한 건이 미뤄진 초기화와 최적화되지 않은 실행을 동시에 부담합니다. 그래서 첫 거래만 유독 느린 것입니다.</p>
+<p>어느 쪽도 결함이 아닙니다. 빠른 기동을 위해 뒤로 미룬 설계상의 트레이드오프이므로, 없앨 대상이 아니라 미리 부담해 둘 대상입니다.</p>
+<h2>선택 가능한 대안과 판단 기준</h2>
+<p>판단 기준은 <strong>"워밍업 시점을 애플리케이션이 스스로 알아야 하는가"</strong> 입니다. 파드가 자동으로 늘고 줄어드는 환경에서는 외부 스크립트가 그 시점을 포착할 수 없고, 반대로 기동 횟수가 적고 배포 절차가 통제된 환경이라면 스크립트로도 충분합니다.</p>
+<table>
+<thead>
+<tr>
+<th>대안</th>
+<th>방식</th>
+<th>한계</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>배포 후 수동 호출</td>
+<td>배포 스크립트에서 주요 API를 호출</td>
+<td>스케일아웃·파드 재기동에는 적용되지 않음. 스크립트가 애플리케이션 변경을 따라가지 못함</td>
+</tr>
+<tr>
+<td>LB 등록 지연</td>
+<td>기동 후 N초 뒤 트래픽 투입</td>
+<td>대기 시간이 근거 없는 상수값. 짧으면 무의미, 길면 배포 시간만 증가</td>
+</tr>
+<tr>
+<td>AOT·CRaC</td>
+<td>네이티브 이미지 또는 체크포인트 복원</td>
+<td>기동 시간 개선 폭은 크지만 라이브러리 호환성 검증 범위가 넓어 점진 적용이 어려움</td>
+</tr>
+<tr>
+<td>애플리케이션 내장 워밍업</td>
+<td>기동 라이프사이클에 워밍업 단계를 편입</td>
+<td>워밍업 대상 정의와 실패 처리 정책을 직접 설계해야 함</td>
+</tr>
+</tbody>
+</table>
+<p>이 글에서는 네 번째, 내장 워밍업 방식을 다룹니다.</p>
+<h2>DevOn Boot Warmup의 구조</h2>
+<p>DevOn Boot는 설정 한 줄(<code>devon.warmup.enabled=true</code>)로 활성화되는 워밍업 기능을 제공합니다. <strong>무엇을 워밍업할지(대상)</strong>, <strong>언제까지 기다릴지(타임아웃)</strong>, <strong>완료 여부를 어떻게 알릴지(상태 노출)</strong> 세 가지 기준으로 설계되었습니다.</p>
+<h3>대상: 두 계층으로 나눈 워밍업</h3>
+<p>첫 번째 계층은 프레임워크가 기본 제공하는 워밍업(이하 기본 워밍업)입니다. 각 항목은 해당 기능을 실제로 쓰는 애플리케이션에서만 활성화되므로 설정을 켜는 것 외에 추가 작업이 없습니다.</p>
+<table>
+<thead>
+<tr>
+<th>대상</th>
+<th>수행 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DataSource</td>
+<td>등록된 모든 데이터소스에 검증 쿼리를 실행해 초기 커넥션 확보 (가장 먼저 실행)</td>
+</tr>
+<tr>
+<td>캐시</td>
+<td>등록된 캐시 인스턴스 사전 생성</td>
+</tr>
+<tr>
+<td>JSON 직렬화</td>
+<td>직렬화·역직렬화 왕복 1회로 직렬화기 캐시 적재</td>
+</tr>
+<tr>
+<td>JWT·암호화 키</td>
+<td>토큰 생성·검증 파이프라인 초기화, 서명 키 사전 생성</td>
+</tr>
+<tr>
+<td>Redis</td>
+<td>커넥션 수립 후 응답 확인</td>
+</tr>
+<tr>
+<td>Kafka Producer</td>
+<td>브로커 연결과 메타데이터 조회까지 수행한 뒤 정리</td>
+</tr>
+</tbody>
+</table>
+<p>여기에 프로젝트 고유의 초기화를 더하고 싶을 때는 F/W에서 제공하는 <code>IWarmup</code> 인터페이스를 구현한 컴포넌트를 등록하면 됩니다. 프레임워크가 자동으로 수집해 기본 항목들과 함께 병렬 실행하며, 실행 우선순위는 <code>@Order</code>로 지정할 수 있습니다.</p>
+<pre><code class="hljs language-java"><span class="hljs-meta">@Component</span>
+<span class="hljs-meta">@Order(100)</span>
+<span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">AccountCodeWarmup</span> <span class="hljs-keyword">implements</span> <span class="hljs-title class_">IWarmup</span> {
+
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">final</span> CodeService codeService;
+
+    <span class="hljs-meta">@Override</span>
+    <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">warmup</span><span class="hljs-params">()</span> {
+        codeService.loadFrequentlyUsedCodes();   <span class="hljs-comment">// 자주 쓰는 코드성 데이터 선적재</span>
+    }
+}
+</code></pre>
+<p>두 번째 계층은 <strong>URL 호출</strong>입니다. 위 항목들은 개별 컴포넌트만 워밍업하므로, 필터 → 인터셉터 → 컨트롤러 → 서비스 → DB로 이어지는 요청 파이프라인은 실제 HTTP 요청이 한 번 지나가야 워밍업이 됩니다. 워밍업은 기동 직후 자기 자신에게 요청을 보내 이 경로를 커버합니다.</p>
+<p><img src="/content-assets/devon/tech/assets/devon-boot-warmup-first-hit-latency/two-layer-warmup.png" alt="기본 워밍업과 URL 호출로 구성된 두 계층 워밍업"></p>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">devon:</span>
+  <span class="hljs-attr">warmup:</span>
+    <span class="hljs-attr">enabled:</span> <span class="hljs-literal">true</span>
+    <span class="hljs-attr">timeout-ms:</span> <span class="hljs-number">5000</span>              <span class="hljs-comment"># 개별 워밍업 항목 타임아웃</span>
+    <span class="hljs-attr">url-timeout-ms:</span> <span class="hljs-number">3000</span>          <span class="hljs-comment"># 개별 URL 호출 타임아웃</span>
+    <span class="hljs-attr">max-total-timeout-ms:</span> <span class="hljs-number">30000</span>   <span class="hljs-comment"># 전체 워밍업 타임아웃 (0: 제한 없음)</span>
+    <span class="hljs-attr">thread-count:</span> <span class="hljs-number">4</span>
+    <span class="hljs-attr">urls:</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-attr">path:</span> <span class="hljs-string">/api/accounts/summary</span>
+        <span class="hljs-attr">repeat:</span> <span class="hljs-number">3</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-attr">path:</span> <span class="hljs-string">/api/cache/init</span>
+        <span class="hljs-attr">method:</span> <span class="hljs-string">POST</span>
+        <span class="hljs-attr">content-type:</span> <span class="hljs-string">application/json</span>
+        <span class="hljs-attr">body:</span> <span class="hljs-string">'{"type":"all"}'</span>
+</code></pre>
+<h3>Readiness Probe 연동</h3>
+<p>워밍업은 기동 완료 직후 별도 스레드에서 비동기로 실행되므로 기동 시간에 영향을 주지 않습니다. 대신 워밍업이 끝나기 전에 트래픽이 들어올 수 있어, 요즘처럼 컨테이너 기반 클라우드 환경이라면 <strong>Readiness Probe와 연계하는 편이 좋습니다.</strong> DevOn Boot는 이를 위한 지표를 제공합니다. Actuator를 쓰고 있다면 자동으로 추가되며, 진행 중에는 <code>OUT_OF_SERVICE</code>, 완료 후에는 <code>UP</code>을 반환합니다.</p>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">management:</span>
+  <span class="hljs-attr">endpoint:</span>
+    <span class="hljs-attr">health:</span>
+      <span class="hljs-attr">group:</span>
+        <span class="hljs-attr">readiness:</span>
+          <span class="hljs-attr">include:</span> <span class="hljs-string">warmupReadiness</span>
+</code></pre>
+<p>이 설정으로 Readiness Probe는 워밍업 완료 전까지 실패 상태를 유지하고, 서비스 엔드포인트에서 해당 파드가 제외됩니다(<a href="https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes">Kubernetes Probe 문서</a>). 롤링 업데이트에서 "기동은 됐지만 아직 느린 파드"가 트래픽을 받는 구간이 사라지는 셈입니다. 응답에는 작업 별 소요 시간과 실패 사유가 함께 노출됩니다.</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"status"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"UP"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"details"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"totalTasks"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">9</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"failedTasks"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"dataSourceWarmup"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"412ms"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"redisWarmup"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"FAILED in 5001ms: timeout after 5000ms"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"url:GET /api/accounts/summary"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"260ms"</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>타임아웃: 서비스 투입이 늦어지지 않도록</h3>
+<p>워밍업의 가장 큰 리스크는 <strong>워밍업이 끝나지 않아 서비스 투입이 늦어지는 것</strong>입니다. DB가 응답하지 않으면 워밍업도 함께 멈추고, Readiness Probe와 연계한 상태라면 그동안 트래픽을 받지 못합니다. Warmup은 3중 타임아웃으로 이를 제한합니다.</p>
+<table>
+<thead>
+<tr>
+<th>설정</th>
+<th>적용 범위</th>
+<th>기본값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>timeout-ms</code></td>
+<td>워밍업 항목 1건</td>
+<td>5,000ms</td>
+</tr>
+<tr>
+<td><code>url-timeout-ms</code></td>
+<td>URL 호출 1건. 연결·응답 대기 시간에도 함께 적용되며, <code>repeat</code> 횟수만큼 비례 확장</td>
+<td>미설정 시 <code>timeout-ms</code></td>
+</tr>
+<tr>
+<td><code>max-total-timeout-ms</code></td>
+<td>전체 워밍업 예산. 앞 단계에서 예산을 모두 쓰면 URL 호출 단계는 건너뜀</td>
+<td>0(제한 없음)</td>
+</tr>
+</tbody>
+</table>
+<p>개별 타임아웃은 <strong>해당 항목이 실제로 실행을 시작한 시점부터</strong> 측정됩니다. 스레드가 부족해 큐에서 기다린 시간은 포함되지 않습니다. 그래서 항목 수가 <code>thread-count</code>보다 많아도, 순서를 기다린 항목이 실패로 기록되지 않습니다. 항목 간 대기 지점도 없어서 느린 항목 하나가 전체를 붙잡지 않으며, 각 항목의 성공·실패와 소요 시간은 로그와 헬스 응답에 남습니다.</p>
+<pre><code class="hljs language-text"># 기동 로그 예시
+INFO Warmup starting: 7 IWarmup tasks found
+INFO Warmup task [dataSourceWarmup] completed in 412ms
+WARN Warmup task [redisWarmup] failed in 5001ms: timeout after 5000ms
+INFO Warmup IWarmup completed: 6/7 tasks succeeded
+INFO Warmup URL calling: 2 endpoints on port 8080
+INFO Warmup task [url:GET /api/accounts/summary] completed in 260ms
+</code></pre>
+<h2>기대 효과와 측정 방법</h2>
+<p>설정 조합을 바꾸며 <strong>첫 번째 API 호출 소요시간</strong>만 측정한 결과입니다. (측정을 위해 단순 조회 API를 호출했으며, 환경에 따라 측정 값은 달라집니다.)</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>설정</th>
+<th>첫 번째 API 호출 소요시간</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>워밍업 미적용 (<code>enabled=false</code>)</td>
+<td>3,689ms</td>
+</tr>
+<tr>
+<td>2</td>
+<td>F/W 워밍업만 적용 (<code>enabled=true</code>, <code>urls</code> 미등록)</td>
+<td>996ms</td>
+</tr>
+<tr>
+<td>3</td>
+<td>F/W 워밍업 + URL 워밍업 적용</td>
+<td>262ms</td>
+</tr>
+</tbody>
+</table>
+<p><code>#1 → #2</code>는 컴포넌트 초기화만으로 약 3.7배, <code>#2 → #3</code>는 URL 호출로 요청 파이프라인까지 데워 추가로 약 3.8배 줄었습니다. 두 계층을 모두 적용한 <code>#1 → #3</code>에서는 더 많은 차이를 보여줍니다.</p>
+<p>해석에는 두 가지 전제가 붙습니다. 먼저 <strong>URL 워밍업의 효과 범위는 등록한 경로에 한정</strong>된다고 보는 편이 정확합니다. 또한 <strong>절대값을 그대로 일반화하기는 어렵습니다.</strong></p>
+<p>그러므로 자기 환경에서는 기동 직후 동일 거래를 <strong>1회만</strong> 호출해 기록하고(2회차부터는 워밍업 효과가 섞입니다), 조건 순서를 섞어 3~5회 반복한 중앙값을 비교하기를 권장합니다.</p>
+<h2>한계와 유의사항</h2>
+<p><strong>워밍업 실패는 UP으로 처리됩니다.</strong> 부가적인 최적화이므로 일부 항목이 실패해도 헬스 상태는 <code>UP</code>을 반환하고 트래픽을 허용하며, 실패 정보는 로그와 헬스 응답에 남습니다. 이를 장애 신호로 다뤄야 한다면 별도로 모니터링해야 합니다.</p>
+<p><strong>URL 워밍업은 실제 요청입니다.</strong> POST를 등록하면 그 API가 실제로 실행됩니다. 상태를 변경하거나 외부로 전문을 보내는 API는 제외하고, 조회 거래나 멱등한 초기화 API로 한정하는 편이 안전합니다. 또한 워밍업 호출에는 인증 정보가 실리지 않아, 인증이 걸린 엔드포인트를 등록하면 실패로 기록됩니다.</p>
+<p><strong>헬스 응답에 내부 정보가 담깁니다.</strong> 워밍업 항목 이름과 호출 경로가 상세 항목에 노출되므로, 헬스 엔드포인트를 외부에 열어두면 내부 구조가 함께 드러납니다. 접근 제어나 노출 범위 제한이 필요합니다.</p>
+<p><strong><code>repeat</code> 횟수를 과도하게 설정하지 않아야 합니다.</strong> <code>repeat</code>은 3~5 정도가 현실적입니다. 앞서 본 JIT 임계값을 감안하면 이 횟수로 최적화 컴파일까지 도달할 수는 없고, 얻을 수 있는 실질적 효과는 클래스 로딩과 최초 초기화 비용을 걷어내는 데 있습니다.</p>
+<p><strong>타임아웃은 결과 기록을 끊는 장치입니다.</strong> 만료되면 해당 항목은 실패로 기록되고 나머지 워밍업은 계속되지만, 이미 응답을 기다리는 작업이 즉시 중단되지는 않습니다. 무한정 대기할 수 있는 호출에는 자체 타임아웃을 함께 두는 편이 안전합니다. <code>max-total-timeout-ms</code> 기본값이 0(제한 없음)이므로 명시적으로 지정하기를 권합니다.</p>
+<h2>마치며</h2>
+<p>첫 거래 지연은 코드 결함이 아니라 <strong>"기동 완료"와 "거래 준비 완료"의 시점 차이</strong>에서 비롯됩니다. 그래서 로그에 남지 않고, 부하 테스트에서 잡히지 않으며, 배포 빈도가 높아질수록 노출이 늘어납니다.</p>
+<p>DevOn Boot에서는 Warmup 기능을 제공해서 이 공백을 해소합니다. 운영 관점에서는 Readiness Probe 연동으로 워밍업 미완료 파드에 트래픽이 들어가지 않게 하고, 3중 타임아웃으로 워밍업이 서비스 투입을 지연시키는 역효과를 제한할 수 있습니다. 개발 관점에서는 데이터소스·캐시·직렬화·JWT·Redis·Kafka처럼 반복적으로 다시 작성되던 워밍업 코드를 설정으로 대체하면 됩니다.</p>
+<p>한편 워밍업은 <strong>애플리케이션 기동 시점에 한정된 처방</strong>입니다. 첫 거래 지연의 뿌리였던 클래스 로딩과 JIT 컴파일은 JVM 런타임 특성의 일부일 뿐이고, 운영이 시작되면 GC 정지 시간, 힙 부족으로 인한 응답 지연, 스레드풀 포화 같은 문제가 이어서 찾아옵니다.</p>
+<p>다음 글에서는 <strong>JVM 성능 튜닝의 기본</strong>을 다룹니다. GC 동작 방식과 알고리즘 선택 기준, 힙 영역 구조와 크기 산정, 스레드 모델과 스레드풀 설정을 금융 시스템 운영 관점에서 정리해 보겠습니다.</p>
+<blockquote>
+<p>※ 본 게시글의 이미지는 AI를 활용해 제작되었습니다.</p>
+</blockquote>17:["$","div",null,{"className":"prose prose-lg max-w-none prose-headings:text-foreground prose-p:text-gray-700 prose-a:text-blue-600 prose-strong:text-foreground","dangerouslySetInnerHTML":{"__html":"$18"}}]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+a:null
+19:I[622,[],"IconMark"]
+c:{"metadata":[["$","title","0",{"children":"배포 직후 첫 거래 지연을 줄이는 DevOn Boot 워밍업 | LG CNS Solutions"}],["$","meta","1",{"name":"description","content":"배포 직후 첫 거래만 느려지는 원인을 프레임워크의 지연 초기화와 JVM 런타임 특성으로 짚고, DevOn Boot Warmup의 두 계층 구조와 Readiness Probe 연동, 3중 타임아웃, 적용 시 유의사항을 정리합니다."}],["$","link","2",{"rel":"canonical","href":"https://lgcns-solution.github.io/kr/solution/devon/tech/devon-boot-warmup-first-hit-latency/"}],["$","link","3",{"rel":"alternate","hrefLang":"ko-KR","href":"https://lgcns-solution.github.io/kr/solution/devon/tech/devon-boot-warmup-first-hit-latency/"}],["$","meta","4",{"property":"og:title","content":"배포 직후 첫 거래 지연을 줄이는 DevOn Boot 워밍업"}],["$","meta","5",{"property":"og:description","content":"배포 직후 첫 거래만 느려지는 원인을 프레임워크의 지연 초기화와 JVM 런타임 특성으로 짚고, DevOn Boot Warmup의 두 계층 구조와 Readiness Probe 연동, 3중 타임아웃, 적용 시 유의사항을 정리합니다."}],["$","meta","6",{"property":"og:url","content":"https://lgcns-solution.github.io/kr/solution/devon/tech/devon-boot-warmup-first-hit-latency/"}],["$","meta","7",{"property":"og:site_name","content":"LG CNS Solutions"}],["$","meta","8",{"property":"og:locale","content":"ko_KR"}],["$","meta","9",{"property":"og:image","content":"https://lgcns-solution.github.io/og-default.png"}],["$","meta","10",{"property":"og:type","content":"article"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"배포 직후 첫 거래 지연을 줄이는 DevOn Boot 워밍업"}],["$","meta","13",{"name":"twitter:description","content":"배포 직후 첫 거래만 느려지는 원인을 프레임워크의 지연 초기화와 JVM 런타임 특성으로 짚고, DevOn Boot Warmup의 두 계층 구조와 Readiness Probe 연동, 3중 타임아웃, 적용 시 유의사항을 정리합니다."}],["$","meta","14",{"name":"twitter:image","content":"https://lgcns-solution.github.io/og-default.png"}],["$","link","15",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}],["$","$L19","16",{}]],"error":null,"digest":"$undefined"}
+11:"$c:metadata"
